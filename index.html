@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="background-animation" id="bgAnimation">
+        <div class="weather-bg-layer" id="weatherBg"></div>
+        <div class="planet planet-1"></div>
+        <div class="planet planet-2"></div>
+        <div class="planet planet-3"></div>
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+        <div class="stars"></div>
+        <div class="rain-container" id="rainContainer"></div>
+    </div>
+
+    <div class="app">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">🌍 Weather Dashboard</h1>
+                <p class="subtitle">Real-time weather information at your fingertips</p>
+            </div>
+        </header>
+
+        <div class="search-container">
+            <input type="text" id="cityInput" placeholder="Enter city name..." class="search-input">
+            <button onclick="getWeather()" class="search-btn">
+                <span class="btn-icon">🔍</span>
+                <span class="btn-text">Search</span>
+            </button>
+        </div>
+
+        <div id="weatherResult" class="weather-card">
+            <p class="placeholder-text">Search for a city to see weather details</p>
+        </div>
+
+        <footer class="footer">
+            <p>Powered by OpenWeatherMap API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
